@@ -33,4 +33,4 @@ Hitachi vẫn là thương hiệu máy lọc không khí đứng đầu về kh�
 
 ## Tổng kết
 
-Với giá bán hơn 19 triệu đồng, bạn đã sở hữu một chiếc máy lọc không khí cao cấp hàng đầu thế giới để bảo vệ sức khỏe cho gia đình và bản thân trong suốt 10 năm mà không phải thay thế bất kì một linh kiện nào. Qủa là một sự đầu tư thông thái và đầy lợi nhuận. Ngoài ra để tìm hiểu các sản phẩm máy lọc không khí bạn hãy truy cập tại: 
+Với giá bán hơn 19 triệu đồng, bạn đã sở hữu một chiếc máy lọc không khí cao cấp hàng đầu thế giới để bảo vệ sức khỏe cho gia đình và bản thân trong suốt 10 năm mà không phải thay thế bất kì một linh kiện nào. Qủa là một sự đầu tư thông thái và đầy lợi nhuận. Ngoài ra, bạn hãy truy cập tại để tìm hiểu các sản phẩm **máy lọc không khí** tại: [https://www.scoop.it/t/air-purifier-2](https://www.scoop.it/t/air-purifier-2)
